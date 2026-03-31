@@ -1,0 +1,13 @@
+/vendor/
+/.idea/
+/.vscode/
+*.log
+.env
+.phpunit.result.cache
+.phpunit.cache/
+
+# PHP dependencies
+composer.lock
+
+# OC
+.github/
