@@ -44,7 +44,11 @@
     },
     "scripts": {
         "test": "phpunit",
-        "analyse": "phpstan analyse src --level=8"
+        "analyse": "phpstan analyse src --level=8",
+        "serve": [
+            "Composer\\Config::disableProcessTimeout",
+            "php -S localhost:8080 -t public"
+        ]
     },
     "minimum-stability": "stable",
     "prefer-stable": true
