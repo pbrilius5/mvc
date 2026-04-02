@@ -16,6 +16,10 @@ $app->getContainer()->add(HomeController::class);
 
 $app->get("/", HomeController::class . "::index");
 $app->get("/about", HomeController::class . "::about");
+$app->get("/index.php", function () {
+    header('Location: /');
+    exit;
+});
 
 $request = RequestHandler::createFromGlobals();
 $response = $app->getRouter()->handle($request);

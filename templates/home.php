@@ -1,2 +1,2 @@
 <h1><?= $this->e($title ?? 'Home') ?></h1>
-<p>Welcome to Prototype MVC - a lightweight MVP framework.</p>
+<p>Welcome to Prototype <strong>MVC</strong> - a lightweight <strong>AJAX</strong> framework.</p>
